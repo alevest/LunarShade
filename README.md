@@ -6,7 +6,7 @@
 
 <p align="center">
   <b>ReShade Comes back with LunarShade.</b><br>
-  Custom shaders. Effects. High Performance.
+  12. 7.
 </p>
 
 <p align="center">
